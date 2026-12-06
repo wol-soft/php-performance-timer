@@ -2,7 +2,7 @@
 [![Minimum PHP Version](https://img.shields.io/badge/php-%3E%3D%207.2-8892BF.svg)](https://php.net/)
 [![Maintainability](https://api.codeclimate.com/v1/badges/2239ba208925a45e59c3/maintainability)](https://codeclimate.com/github/wol-soft/php-performance-timer/maintainability)
 [![Test Coverage](https://api.codeclimate.com/v1/badges/2239ba208925a45e59c3/test_coverage)](https://codeclimate.com/github/wol-soft/php-performance-timer/test_coverage)
-[![Build Status](https://travis-ci.com/wol-soft/php-performance-timer.svg?branch=master)](https://travis-ci.com/wol-soft/php-performance-timer)
+[![Build Status](https://github.com/wol-soft/php-performance-timer/actions/workflows/main.yml/badge.svg)](https://github.com/wol-soft/php-performance-timer/actions/workflows/main.yml)
 [![Coverage Status](https://coveralls.io/repos/github/wol-soft/php-performance-timer/badge.svg?branch=master)](https://coveralls.io/github/wol-soft/php-performance-timer?branch=master)
 [![MIT License](https://img.shields.io/packagist/l/wol-soft/php-performance-timer.svg)](https://github.com/wol-soft/php-performance-timer/blob/master/LICENSE)
 
